@@ -91,13 +91,22 @@ rules:
   # 游侠星空
   - DOMAIN-SUFFIX,gamersky.com,DIRECT
   - DOMAIN-SUFFIX,gamersky.net,DIRECT
+  # Doorzo
+  - DOMAIN-KEYWORD,doorzo,DIRECT
+  - DOMAIN-SUFFIX,doorzo.com,DIRECT
+  - DOMAIN-SUFFIX,doorzo.cn,DIRECT
+  # Netflix
+  - DOMAIN-SUFFIX,netflix.com,PROXY
+  - DOMAIN-SUFFIX,netflix.net,PROXY
+  - DOMAIN-SUFFIX,nflxvideo.net,PROXY
+  - DOMAIN-SUFFIX,nflximg.net,PROXY
+  - DOMAIN-SUFFIX,nflxso.net,PROXY
+  - DOMAIN-SUFFIX,nflxext.com,PROXY
+  - DOMAIN-SUFFIX,nflxsearch.net,PROXY
   # 国内直连
   - GEOIP,CN,DIRECT
   # 投屏直连
   - GEOIP,LAN,DIRECT
-  # Netflix
-  - DOMAIN-SUFFIX,netflix.com,PROXY
-  - DOMAIN-SUFFIX,nflxvideo.net,PROXY
   # YouTube
   - DOMAIN-SUFFIX,youtube.com,PROXY
   - DOMAIN-SUFFIX,googlevideo.com,PROXY
